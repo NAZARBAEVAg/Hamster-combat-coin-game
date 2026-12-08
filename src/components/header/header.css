@@ -1,0 +1,48 @@
+header{
+    margin: 56px 10px 0px 10px;
+    display: flex;
+    justify-content: center;
+   gap: 20px; 
+   align-items: center;
+}
+.headL{
+   display: flex;
+   gap: 10px;
+  color: antiquewhite;
+}
+.profil{
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 800;
+    border-radius: 50%;
+    background: linear-gradient(90deg, #7C5CFF 0%, #FF4FA3 100%);
+    gap: 10px;
+}
+.headT{
+    color: antiquewhite;
+    font-size: 15px;
+    margin-top: 7px;
+}
+
+.headB{
+    padding: 6px 12px;
+    border: 1px solid  rgb(250, 248, 248);
+    border-radius: 999px;
+    background-color: rgba(151, 148, 144, 0.308);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 17px;
+    font-weight: 600;
+    color: rgb(250, 248, 248);
+}
+.headB>span{
+    background-color: rgb(250, 248, 248);
+    width: 10px;
+    border-radius: 50%;
+    height: 10px;
+}
